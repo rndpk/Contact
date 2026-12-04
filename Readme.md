@@ -1,3 +1,3 @@
 Hey!
 
-To grab my attention create a new issue here.
+To grab my attention please create a new issue here.
